@@ -1,0 +1,18 @@
+name: Community issue claims
+on:
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: "30 4 * * *"
+permissions:
+  issues: write
+jobs:
+  claims:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: takanome-dev/assign-issue-action@c7086b052ac0039e7192085e82de2f9d74080f0b  # pin to a reviewed commit
+        with:
+          required_label: community
+          days_until_unassign: 14
+          reminder_days: 4  # confirm it counts back from the release day
+          pin_label: pr-open

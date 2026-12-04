@@ -1,0 +1,11 @@
+# CODEOWNERS
+
+/drivers/mysql/        @olake-sop-test/mysql-owners
+/drivers/postgres/     @olake-sop-test/postgres-owners
+/drivers/mongodb/      @olake-sop-test/mongodb-owners
+/destination/iceberg/  @olake-sop-test/iceberg-owners
+
+/.github/CODEOWNERS @olake-sop-test/olake-admins
+
+/constants/state-versions.json @olake-sop-test/state-version-owners
+/tests/testutils/compatibility/compatibility_rules.json @olake-sop-test/state-version-owners
